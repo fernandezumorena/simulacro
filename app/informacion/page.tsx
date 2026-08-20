@@ -13,7 +13,7 @@ const bloques = [
   },
   {
     title: "Transporte",
-    desc: "Pasajes de avión/micro, traslados y horarios.",
+    desc: "Pasajes/Ticket, traslados y horarios.",
     icon: Plane,
   },
 ];
